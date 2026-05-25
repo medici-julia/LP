@@ -1,0 +1,27 @@
+#include <stdio.h>
+
+void imprimirBinario(unsigned int num) {
+    int comecou_imprimir = 0;
+    for (int i = 31; i >= 0; i--) {
+        int bit = (num >> i) & 1;
+        if (bit == 1) {
+            comecou_imprimir = 1;
+        }
+        if (comecou_imprimir) {
+            printf("%d", bit);
+        }
+    }
+ 
+    if (!comecou_imprimir) {
+        printf("0");
+    }
+
+    printf("\n");
+}
+
+int main() {
+    unsigned int numero = 43; 
+    printf("O numero %u em binario e: ", numero);
+    imprimirBinario(numero);
+    return 0;
+}

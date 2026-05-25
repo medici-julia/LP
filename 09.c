@@ -6,5 +6,5 @@ int main () {
 int lado;
 printf("Digite o lado do quadrado: \n");
 scanf("%.2d",&lado);
-printf("O dobro da Área do quadrado é: %.2d \n", 2*lado*lado);
+printf("O dobro da área do quadrado é: %.2d \n", 2*lado*lado);
 }
